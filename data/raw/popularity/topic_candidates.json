@@ -1,0 +1,1163 @@
+{
+    "Arsenal": [
+        {
+            "mid": "/m/0xbm",
+            "title": "Arsenal F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/06m6kq",
+            "title": "Arsenal W.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11nqf2l422",
+            "title": "Ipswich vs Arsenal FC",
+            "type": "Event"
+        },
+        {
+            "mid": "/m/03qkwdk",
+            "title": "Arsenal F.C.\u2013Chelsea F.C. rivalry",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/0460sn",
+            "title": "Arsenal F\u00fatbol Club",
+            "type": "Football team"
+        }
+    ],
+    "Aston Villa": [
+        {
+            "mid": "/m/0bl8l",
+            "title": "Aston Villa F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11mf7vsl_r",
+            "title": "AFC Bournemouth vs Aston Villa FC",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11frtjn8sl",
+            "title": "Aston Villa Football Club",
+            "type": "Soccer club in Birmingham, England"
+        },
+        {
+            "mid": "/g/11b824w4dq",
+            "title": "Aston Villa FC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11bw46qkc1",
+            "title": "Aston Villa FC Ticket Office - Phone & Online Only",
+            "type": "Event ticket seller in Birmingham, England"
+        }
+    ],
+    "Birmingham": [
+        {
+            "mid": "/m/0199gx",
+            "title": "Birmingham City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11nk8430bg",
+            "title": "Wrexham FC vs Birmingham City",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/0d8f0f",
+            "title": "Birmingham City W.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0516x6",
+            "title": "St Andrew's",
+            "type": "Stadium in Birmingham, England"
+        },
+        {
+            "mid": "/g/11mm8ryf6g",
+            "title": "Birmingham City FC",
+            "type": "Topic"
+        }
+    ],
+    "Blackburn": [
+        {
+            "mid": "/m/01rly6",
+            "title": "Blackburn Rovers F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0k3lbvx",
+            "title": "Blackburn Rovers F.C. Under-23s and Academy",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11gh64cdyy",
+            "title": "Blackburn Rovers F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11z6qwx6f_",
+            "title": "Blackburn Rovers F.C. - Version 6 - Android",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11wmrjvgfn",
+            "title": "Blackburn Rovers FC V CCFC Awayday Travel",
+            "type": "Topic"
+        }
+    ],
+    "Blackpool": [
+        {
+            "mid": "/m/01kj5h",
+            "title": "Blackpool F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11h0blzdf",
+            "title": "Blackpool FC Stadium Hotel, a member of Radisson Individuals",
+            "type": "Hotel in Blackpool, England"
+        },
+        {
+            "mid": "/g/11lp6llbn6",
+            "title": "Blackpool FC - Version 7 - Android",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11z6qxdbcn",
+            "title": "Blackpool FC - Version 1.1.14 - iOS",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11bwfl5h55",
+            "title": "Blackpool FC Shop & Ticket Office",
+            "type": "Event ticket seller in Blackpool, England"
+        }
+    ],
+    "Bolton": [
+        {
+            "mid": "/m/01rlz4",
+            "title": "Bolton Wanderers F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/04lhrgj",
+            "title": "Bolton Wanderers FC B",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11nk0r4yhb",
+            "title": "Watford Hospitality",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11nk12vxpy",
+            "title": "Southampton Hospitality",
+            "type": "Sports event"
+        },
+        {
+            "mid": "/g/11zcv8vxch",
+            "title": "Bolton Wanderers v Middlesbrough",
+            "type": "English Football League episode"
+        }
+    ],
+    "Bournemouth": [
+        {
+            "mid": "/m/02b0xq",
+            "title": "AFC Bournemouth",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11mf7vsl_r",
+            "title": "AFC Bournemouth vs Aston Villa FC",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11hdf20z5j",
+            "title": "AFC Bournemouth under-21",
+            "type": "Soccer team"
+        },
+        {
+            "mid": "/g/11x_594gyl",
+            "title": "Everton FC vs AFC Bournemouth",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11vpy0vvk8",
+            "title": "AFC Bournemouth Women",
+            "type": "Football club"
+        }
+    ],
+    "Bradford": [
+        {
+            "mid": "/m/027pwl",
+            "title": "Bradford City AFC",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/12hpvnh7s",
+            "title": "Bradford City AFC Ticket Office",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11zb7g_vyg",
+            "title": "Bradford City AFC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11n3xrkmdw",
+            "title": "Bradford City AFC - Version 4.0.11 - iOS",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11l65v81m1",
+            "title": "Bradford City AFC",
+            "type": "Topic"
+        }
+    ],
+    "Brighton": [
+        {
+            "mid": "/g/11c3yrxf1d",
+            "title": "Brighton & Hove Albion F.C. Under-21s and Academy",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11mf7vsm3m",
+            "title": "Brighton & Hove Albion vs Crystal Palace",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11mf7yqhqb",
+            "title": "Brighton & Hove Albion vs Manchester United",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/0j2pg",
+            "title": "Brighton & Hove Albion F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11mz7s3m6l",
+            "title": "Liverpool FC V Brighton & Hove Albion",
+            "type": "Topic"
+        }
+    ],
+    "Burnley": [
+        {
+            "mid": "/m/0212mp",
+            "title": "Burnley F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11wpq0v189",
+            "title": "Burnley FC | Ticket Office",
+            "type": "Sports club in Burnley, England"
+        },
+        {
+            "mid": "/g/11y0pvkh0k",
+            "title": "Burnley FC News",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/07np4h",
+            "title": "Turf Moor",
+            "type": "Stadium in Burnley, England"
+        },
+        {
+            "mid": "/g/11gh64d_w_",
+            "title": "Burnley F.C. under-21",
+            "type": "Soccer club"
+        }
+    ],
+    "Cardiff": [
+        {
+            "mid": "/m/0dwz3t",
+            "title": "Cardiff City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/02794kc",
+            "title": "Cardiff City Stadium",
+            "type": "Stadium in Cardiff, Wales"
+        },
+        {
+            "mid": "/g/11ggmlkx3d",
+            "title": "Cardiff City FC under-21",
+            "type": "Soccer team"
+        },
+        {
+            "mid": "/g/11zgsk74x_",
+            "title": "Cardiff City v Watford",
+            "type": "English Championship Soccer episode"
+        },
+        {
+            "mid": "/m/0vpnq29",
+            "title": "Cardiff City F.C.",
+            "type": "Women"
+        }
+    ],
+    "Charlton": [
+        {
+            "mid": "/m/01z1r",
+            "title": "Charlton Athletic F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0b85n0",
+            "title": "Charlton Athletic Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/1tdf0m4w",
+            "title": "Charlton Athletic FC",
+            "type": "Soccer club in London, England"
+        },
+        {
+            "mid": "/g/11f50g2n78",
+            "title": "Charlton Athletic F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/1v2d_s7m",
+            "title": "Charlton Athletic FC Training Ground",
+            "type": "Park in London, England"
+        }
+    ],
+    "Chelsea": [
+        {
+            "mid": "/m/023fb",
+            "title": "Chelsea F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0c12xl",
+            "title": "Chelsea F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0gg9l1m",
+            "title": "Chelsea F.C.\u2013Leeds United F.C. rivalry",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11zdz5qptl",
+            "title": "Chelsea v Luton Town",
+            "type": "English Football League Cup Soccer episode"
+        },
+        {
+            "mid": "/g/11c1_gnmt6",
+            "title": "Chelsea F.C.\u2013Tottenham Hotspur F.C. rivalry",
+            "type": "Topic"
+        }
+    ],
+    "Coventry": [
+        {
+            "mid": "/m/0284gc",
+            "title": "Coventry City Football Club",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11ggn11bf5",
+            "title": "Coventry City F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11zcp4nr07",
+            "title": "Coventry City FC at Nottingham Forest FC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11zcvwrhp1",
+            "title": "Coventry City v Fulham",
+            "type": "Fotboll: Engelska Premier League episode"
+        },
+        {
+            "mid": "/g/11zg3v8bj7",
+            "title": "Sunderland vs Coventry City",
+            "type": "Sports event"
+        }
+    ],
+    "Crystal Palace": [
+        {
+            "mid": "/m/0223bl",
+            "title": "Crystal Palace F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0cxstw",
+            "title": "Crystal Palace F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11hcvh1bdr",
+            "title": "Crystal Palace F.C. under-21",
+            "type": "1861"
+        },
+        {
+            "mid": "/m/0n_js2v",
+            "title": "Brighton & Hove Albion F.C.\u2013Crystal Palace F.C. rivalry",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11z8rlf87j",
+            "title": "Crystal Palace vs Brentford",
+            "type": "Topic"
+        }
+    ],
+    "Derby": [
+        {
+            "mid": "/m/0cj_v7",
+            "title": "Derby County Football Club",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11z9rp2c6k",
+            "title": "Derby County FC - Version 240 - Android",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11yzm8scmz",
+            "title": "Derby County FC - Version 2.0.11 - iOS",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11wx1t5zc8",
+            "title": "Derby County FC V CCFC Awayday Travel",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/0bs0zbl",
+            "title": "Derby County F.C. Women",
+            "type": "Football club"
+        }
+    ],
+    "Everton": [
+        {
+            "mid": "/m/0mmd6",
+            "title": "Everton F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0dyplb",
+            "title": "Everton F.C. Women",
+            "type": "Association Football team"
+        },
+        {
+            "mid": "/g/11z4_8j18p",
+            "title": "Everton FC Stadium Tour",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/122pkqvb",
+            "title": "Everton F.C. Reserves and Academy",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11x_594gyl",
+            "title": "Everton FC vs AFC Bournemouth",
+            "type": "Event"
+        }
+    ],
+    "Fulham": [
+        {
+            "mid": "/m/02_lt",
+            "title": "Fulham F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11z94y56r0",
+            "title": "Fulham FC at Ipswich Town FC",
+            "type": "Tournament"
+        },
+        {
+            "mid": "/g/11fxx2y89n",
+            "title": "Fulham F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/m/04w8z5",
+            "title": "Fulham F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11hdxfttq1",
+            "title": "history of Fulham F.C.",
+            "type": "Topic"
+        }
+    ],
+    "Huddersfield": [
+        {
+            "mid": "/m/01j95f",
+            "title": "Huddersfield Town A.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0128rj64",
+            "title": "Huddersfield F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11b7q7wzl5",
+            "title": "STEVE. ELY",
+            "type": "Author"
+        },
+        {
+            "mid": "/m/03y___",
+            "title": "Accu Stadium",
+            "type": "Multi-purpose stadium in Huddersfield, England"
+        },
+        {
+            "mid": "/g/11zg_236hc",
+            "title": "Huddersfield Town v Leicester City",
+            "type": "Event"
+        }
+    ],
+    "Hull": [
+        {
+            "mid": "/m/02b2np",
+            "title": "Hull City A.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11zgt2zgsv",
+            "title": "Hull City v Brentford",
+            "type": "Fotboll: Engelska Premier League episode"
+        },
+        {
+            "mid": "/g/11fvt9z0t0",
+            "title": "Hull City AFC vs. Aston Villa FC",
+            "type": "Fotboll: Engelska Premier League episode"
+        },
+        {
+            "mid": "/m/02qf7ph",
+            "title": "Hull City Ladies F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11lzgs1_gd",
+            "title": "Hull City FC V CCFC Awayday Travel",
+            "type": "Topic"
+        }
+    ],
+    "Ipswich": [
+        {
+            "mid": "/m/01zhs3",
+            "title": "Ipswich Town F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11nqf2l422",
+            "title": "Ipswich vs Arsenal FC",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11zf9r9vbq",
+            "title": "Carabao Cup - Ipswich Town FC vs Arsenal",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11g9qsx72c",
+            "title": "Ipswich Town F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11w3t54h0_",
+            "title": "Ipswich Town v Liverpool",
+            "type": "Fotboll: Engelska Premier League episode"
+        }
+    ],
+    "Leeds": [
+        {
+            "mid": "/m/01xn7x1",
+            "title": "Leeds United F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0gg9l1m",
+            "title": "Chelsea F.C.\u2013Leeds United F.C. rivalry",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11f501z69l",
+            "title": "Leeds United F.C. under-21",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11c6tyyw87",
+            "title": "Leeds United FC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/04jlbg5",
+            "title": "Leeds United F.C. Under-21s and Academy",
+            "type": "Topic"
+        }
+    ],
+    "Leicester": [
+        {
+            "mid": "/m/01rlzn",
+            "title": "Leicester City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0bmfzkq",
+            "title": "Leicester City W.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11ffl_t86w",
+            "title": "2018 Leicester helicopter crash",
+            "type": "Helicopter crash"
+        },
+        {
+            "mid": "/g/11zg_236hc",
+            "title": "Huddersfield Town v Leicester City",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11dxd4w7c1",
+            "title": "Leicester City FC",
+            "type": "Topic"
+        }
+    ],
+    "Liverpool": [
+        {
+            "mid": "/m/04ltf",
+            "title": "Liverpool F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/026xq8h",
+            "title": "Liverpool F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0cngtq",
+            "title": "Liverpool F.C. (Montevideo)",
+            "type": "Montevideo"
+        },
+        {
+            "mid": "/g/11yc2xfykb",
+            "title": "Doubters to Believers: Liverpool FC - Klopp's Era",
+            "type": "TV series"
+        },
+        {
+            "mid": "/g/1hc3ygzbd",
+            "title": "Liverpool FC Ticket Office",
+            "type": "Event ticket seller in Liverpool, England"
+        }
+    ],
+    "Man City": [
+        {
+            "mid": "/m/01634x",
+            "title": "Manchester City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/02z8vy5",
+            "title": "Manchester City W.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/02z3b_f",
+            "title": "Manchester City F.C. Under-21s and Academy",
+            "type": "Football squad"
+        },
+        {
+            "mid": "/g/11jy8wb4gy",
+            "title": "FC Porto v Manchester City",
+            "type": "UEFA Champions League episode"
+        },
+        {
+            "mid": "/g/11g9mdnd38",
+            "title": "Manchester City F.C. under-19",
+            "type": "Football team"
+        }
+    ],
+    "Man United": [
+        {
+            "mid": "/m/050fh",
+            "title": "Manchester United F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/01634x",
+            "title": "Manchester City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/01cd5l",
+            "title": "Eric Cantona",
+            "type": "French actor and former footballer"
+        },
+        {
+            "mid": "/g/11f647tsqd",
+            "title": "Manchester United W.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/120x5vdp",
+            "title": "Manchester United F.C. Under-21s and Academy",
+            "type": "Topic"
+        }
+    ],
+    "Middlesbrough": [
+        {
+            "mid": "/m/01rl_3",
+            "title": "Middlesbrough F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11g9g1_ry5",
+            "title": "Middlesbrough F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/m/02rp7_p",
+            "title": "Middlesbrough F.C. Under-21s and Academy",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/012hchmf",
+            "title": "Middlesbrough F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11zbt2p5xc",
+            "title": "Derby County vs Middlesbrough",
+            "type": "Sports event"
+        }
+    ],
+    "Newcastle": [
+        {
+            "mid": "/m/0fvly",
+            "title": "Newcastle United F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/03d4g8",
+            "title": "Newcastle Jets FC",
+            "type": "Soccer club"
+        },
+        {
+            "mid": "/m/02qybgk",
+            "title": "Newcastle United F.C. Under-21s and Academy",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/0b__xh1",
+            "title": "Liverpool F.C. 4\u20133 Newcastle United F.C.",
+            "type": "1996"
+        },
+        {
+            "mid": "/g/11d_w5bxgd",
+            "title": "Newcastle United F.C. under-21",
+            "type": "Football team"
+        }
+    ],
+    "Norwich": [
+        {
+            "mid": "/m/01kwhf",
+            "title": "Norwich City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11hcvct6kp",
+            "title": "Norwich City F.C. under-21",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11mz09vfg2",
+            "title": "Norwich City FC - Version 1305 - Android",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11wq6t4ng3",
+            "title": "Norwich City FC V CCFC Awayday Travel",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11yvpdydjb",
+            "title": "Norwich City FC - Version 1.11.3 - iOS",
+            "type": "Topic"
+        }
+    ],
+    "Portsmouth": [
+        {
+            "mid": "/m/03v0d1",
+            "title": "Fratton Park",
+            "type": "Stadium in Portsmouth, England"
+        },
+        {
+            "mid": "/m/026dbh1",
+            "title": "Portsmouth F.C. Ladies",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11y45fhn7r",
+            "title": "Portsmouth FC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11xzlw1hjv",
+            "title": "Portsmouth FC Store",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11ywvx5dzj",
+            "title": "Portsmouth FC - Version 1.0.13 - iOS",
+            "type": "Topic"
+        }
+    ],
+    "QPR": [
+        {
+            "mid": "/m/0ljbg",
+            "title": "Queens Park Rangers F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11hcvc8jty",
+            "title": "Queens Park Rangers FC under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11t5jmvxql",
+            "title": "QPR vs. Burnley",
+            "type": "English Championship Soccer episode"
+        },
+        {
+            "mid": "/g/11pdfld609",
+            "title": "Manchester City F.C. 3\u20132 Queens Park Rangers F.C.",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11nr2qgc_4",
+            "title": "West Ham United v Queens Park Rangers",
+            "type": "English Football League episode"
+        }
+    ],
+    "Reading": [
+        {
+            "mid": "/m/016gp5",
+            "title": "Reading F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0j7jbgd",
+            "title": "Reading F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11d_w437q8",
+            "title": "Reading F.C. Under-21",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/1yh9ty4_0",
+            "title": "Reading FC Fanstore",
+            "type": "Clothing store in Reading, England"
+        },
+        {
+            "mid": "/g/11nhzsz6ml",
+            "title": "Reading FC - Version 10 - Android",
+            "type": "Topic"
+        }
+    ],
+    "Sheffield United": [
+        {
+            "mid": "/m/01tqfs",
+            "title": "Sheffield United F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11cky48lkh",
+            "title": "Sheffield United FC Under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11wv7n_mcp",
+            "title": "Sheffield United FC V CCFC Awayday Travel",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11h_vw805d",
+            "title": "adidas Sheffield Utd Away Jersey 2019-2020",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11p2qh2thv",
+            "title": "adidas Sheffield Utd Home Jersey 2019-2020",
+            "type": "Topic"
+        }
+    ],
+    "Southampton": [
+        {
+            "mid": "/m/0k_l4",
+            "title": "Southampton F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11zgsj7tgq",
+            "title": "Lincoln City v Southampton",
+            "type": "English Championship Soccer episode"
+        },
+        {
+            "mid": "/g/11hdyfysnr",
+            "title": "Southampton F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11g9f_8y22",
+            "title": "Southampton F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11yhgrbphh",
+            "title": "Southampton FC",
+            "type": "Topic"
+        }
+    ],
+    "Stoke": [
+        {
+            "mid": "/m/01cwm1",
+            "title": "Stoke City F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11g9f_dtk0",
+            "title": "Stoke City F.C. under-21",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0k0rpkr",
+            "title": "Stoke City Ladies FC",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/121xkblp",
+            "title": "Stoke City F.C. Under-21s and Academy",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11bx1c77w8",
+            "title": "Stoke City FC Club Store",
+            "type": "Store in Stoke-on-Trent, England"
+        }
+    ],
+    "Sunderland": [
+        {
+            "mid": "/m/0196bp",
+            "title": "Sunderland A.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11z0yn4xkk",
+            "title": "SUNDERLAND x LEEDS",
+            "type": "Event"
+        },
+        {
+            "mid": "/g/11wj396mvs",
+            "title": "Sunderland FC V CCFC Awayday Travel",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11y0rp_4_7",
+            "title": "Sunderland FC vs Crystal Palace FC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11mf7ywg9b",
+            "title": "Sunderland FC vs Burnley FC",
+            "type": "Event"
+        }
+    ],
+    "Swansea": [
+        {
+            "mid": "/m/02b190",
+            "title": "Swansea City A.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11d_w6mwm0",
+            "title": "Swansea City A.F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11hcf1j2jf",
+            "title": "Swansea City AFC vs. West Ham United FC",
+            "type": "Fotboll: Engelska Premier League episode"
+        },
+        {
+            "mid": "/g/11bbx2t2_m",
+            "title": "Swansea City AFC Training Academy",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11z7snn3pg",
+            "title": "West Ham United vs Swansea City",
+            "type": "Topic"
+        }
+    ],
+    "Tottenham": [
+        {
+            "mid": "/m/0hvjr",
+            "title": "Tottenham Hotspur F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0wxrgdx",
+            "title": "Tottenham Hotspur F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11c1_gnmt6",
+            "title": "Chelsea F.C.\u2013Tottenham Hotspur F.C. rivalry",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/03tw4y",
+            "title": "Tottenham Hotspur Stadium",
+            "type": "Stadium in London, England"
+        },
+        {
+            "mid": "/m/0g7j1j",
+            "title": "Tottenham Hotspur F.C. Under-21s and Academy",
+            "type": "Topic"
+        }
+    ],
+    "Watford": [
+        {
+            "mid": "/m/0lmm3",
+            "title": "Watford F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/02r3xzr",
+            "title": "Watford F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11c6vff9t9",
+            "title": "Watford FC",
+            "type": "Topic"
+        },
+        {
+            "mid": "/g/11hcvhdn9b",
+            "title": "Watford FC under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11z7t1bw_4",
+            "title": "Burnley vs Watford",
+            "type": "Topic"
+        }
+    ],
+    "West Brom": [
+        {
+            "mid": "/m/085v7",
+            "title": "West Bromwich Albion F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11bwh9sg5w",
+            "title": "West Bromwich Albion F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11f00ns0t8",
+            "title": "West Bromwich Albion F.C. Under-21s and Academy",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11hcf1s9xp",
+            "title": "West Bromwich Albion FC vs. Southampton",
+            "type": "FA Cup Football episode"
+        },
+        {
+            "mid": "/g/11t3zhnv14",
+            "title": "West Brom vs Watford",
+            "type": "English Championship Soccer episode"
+        }
+    ],
+    "West Ham": [
+        {
+            "mid": "/m/0ckf6",
+            "title": "West Ham United F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/0463t5h",
+            "title": "Millwall F.C.\u2013West Ham United F.C. rivalry",
+            "type": "Topic"
+        },
+        {
+            "mid": "/m/043jvmq",
+            "title": "West Ham United F.C. Women",
+            "type": "Football club"
+        },
+        {
+            "mid": "/m/06blrc",
+            "title": "West Ham United F.C. Under-21s and Academy",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11jh84pt26",
+            "title": "West Ham United FC vs. Southampton FC",
+            "type": "Fotboll: Engelska Premier League episode"
+        }
+    ],
+    "Wigan": [
+        {
+            "mid": "/m/02029f",
+            "title": "Wigan Athletic F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11nr2qb6m6",
+            "title": "Leicester City v Wigan Athletic",
+            "type": "English League One Soccer episode"
+        },
+        {
+            "mid": "/g/11fy4vbvys",
+            "title": "Wigan Athletic F.C. under-23",
+            "type": "Football team"
+        },
+        {
+            "mid": "/g/11nr2qlyl1",
+            "title": "Wigan Athletic v Bromley",
+            "type": "English League One Soccer episode"
+        },
+        {
+            "mid": "/g/11z6qx2g4d",
+            "title": "Wigan Athletic FC - Version 2.2.2 - iOS",
+            "type": "Topic"
+        }
+    ],
+    "Wolves": [
+        {
+            "mid": "/m/01fwqn",
+            "title": "Wolverhampton Wanderers F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11hdf25xwd",
+            "title": "Wolverhampton Wanderers F.C. under-21",
+            "type": "Football team"
+        },
+        {
+            "mid": "/m/0c3w9p9",
+            "title": "Wolverhampton Wanderers W.F.C.",
+            "type": "Football club"
+        },
+        {
+            "mid": "/g/11nr2qf8sr",
+            "title": "Wolverhampton Wanderers v Blackburn Rovers",
+            "type": "English Football League episode"
+        },
+        {
+            "mid": "/g/11zgsjy69b",
+            "title": "Birmingham City v Wolverhampton Wanderers",
+            "type": "English Football League episode"
+        }
+    ]
+}
