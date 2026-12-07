@@ -1,0 +1,19 @@
+{
+  "clubs": [
+    "Everton",
+    "Newcastle",
+    "QPR",
+    "Southampton",
+    "Stoke"
+  ],
+  "ids": [
+    "/m/0mmd6",
+    "/m/0fvly",
+    "/m/0ljbg",
+    "/m/0k_l4",
+    "/m/01cwm1"
+  ],
+  "start": "2012-07-01",
+  "end": "2014-06-30",
+  "region": "UK"
+}

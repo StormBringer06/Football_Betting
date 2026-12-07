@@ -1,0 +1,19 @@
+{
+  "clubs": [
+    "Everton",
+    "Swansea",
+    "Tottenham",
+    "West Brom",
+    "West Ham"
+  ],
+  "ids": [
+    "/m/0mmd6",
+    "/m/02b190",
+    "/m/0hvjr",
+    "/m/085v7",
+    "/m/0ckf6"
+  ],
+  "start": "2011-07-01",
+  "end": "2013-06-30",
+  "region": "UK"
+}

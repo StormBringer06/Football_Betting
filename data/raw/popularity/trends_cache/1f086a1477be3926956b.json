@@ -1,0 +1,19 @@
+{
+  "clubs": [
+    "Everton",
+    "Crystal Palace",
+    "Leicester",
+    "Man City",
+    "Newcastle"
+  ],
+  "ids": [
+    "/m/0mmd6",
+    "/m/0223bl",
+    "/m/01rlzn",
+    "/m/01634x",
+    "/m/0fvly"
+  ],
+  "start": "2013-07-01",
+  "end": "2015-06-30",
+  "region": "UK"
+}
