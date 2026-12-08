@@ -1,0 +1,19 @@
+{
+  "clubs": [
+    "Everton",
+    "Man City",
+    "Newcastle",
+    "Southampton",
+    "Stoke"
+  ],
+  "ids": [
+    "/m/0mmd6",
+    "/m/01634x",
+    "/m/0fvly",
+    "/m/0k_l4",
+    "/m/01cwm1"
+  ],
+  "start": "2015-07-01",
+  "end": "2017-06-30",
+  "region": "UK"
+}

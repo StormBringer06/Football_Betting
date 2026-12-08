@@ -1,0 +1,19 @@
+{
+  "clubs": [
+    "Everton",
+    "Swansea",
+    "Tottenham",
+    "Watford",
+    "West Brom"
+  ],
+  "ids": [
+    "/m/0mmd6",
+    "/m/02b190",
+    "/m/0hvjr",
+    "/m/0lmm3",
+    "/m/085v7"
+  ],
+  "start": "2014-07-01",
+  "end": "2016-06-30",
+  "region": "UK"
+}

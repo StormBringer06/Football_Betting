@@ -1,0 +1,19 @@
+{
+  "clubs": [
+    "Everton",
+    "Chelsea",
+    "Crystal Palace",
+    "Huddersfield",
+    "Leicester"
+  ],
+  "ids": [
+    "/m/0mmd6",
+    "/m/023fb",
+    "/m/0223bl",
+    "/m/01j95f",
+    "/m/01rlzn"
+  ],
+  "start": "2015-07-01",
+  "end": "2017-06-30",
+  "region": "UK"
+}
